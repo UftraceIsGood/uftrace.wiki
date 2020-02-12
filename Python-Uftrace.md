@@ -127,3 +127,9 @@ cpython.html
 - flame-graph: https://uftrace.github.io/dump/cpython.svg
 
 [![cpython.svg](https://uftrace.github.io/dump/cpython.svg)](https://uftrace.github.io/dump/cpython.svg)
+
+하나의 파이썬 파일을 가지고 하려면 다음과 같이 입력하면 된다.
+```
+$ uftrace record -D 4 -a ./python test.py
+$ uftrace report
+```
