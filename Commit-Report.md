@@ -1,13 +1,15 @@
 # Commit 분석 보고서
 ### 윤대헌
 1. commit 링크: https://github.com/namhyung/uftrace/commit/adaf81bbca221c3cd620fa0be3e05ec3f05f01ed#diff-55d9951cf014e98a105110179653f9df
-1. commit 메시지 해석:
+2. commit 메시지 해석:
 test: Update basic abc testcase (abc 파일 테스트 테이스를 업데이트했습니다.)
 The abc test is to check basic functionality of the ftrace.  Rename it and update the testcode to exit with 0 normally. (abc파일은 (u)ftrace의 기본적인 기능을 확인할 수 있습니다. 정상적으로 탈출하기 위해(0 반환) 테스트코드를 업데이트 하고 이름을 바꾸었습니다.)
 
-1. commit 코드 (주요)수정분 캡쳐:
+3. commit 코드 (주요)수정분 캡쳐:
 
-1. commit 코드 수정내용 간략해석(이해가 가능한지점까지)
+![](https://lh4.googleusercontent.com/FMzq9Nu6Tb2JDLbIiO8lK6cMg8jTNy2UgkXvx-1HPuPHd7qMQ1SjtxaJoAPzWdN1IWvtmj09HOnNUY2rtl3m9Gp9rYMNE5u2WfKcH1dLPKKcHzYvNuj4lppScBIbL7iYXYw4pqD6)
+
+4. commit 코드 수정내용 간략해석(이해가 가능한지점까지)
  test를 실행할수 있는 파이썬 파일이 생김과 동시에, s-abc.c에서 입력 인수를 받는 부분이 생긴 것을 확인할 수 있었다.
  t001_basic.py는 s-abc.c을 uftrace로 실행했을 때의 정답을 적어놓은 곳이다.
 s-abc.c의 첫 파일 생성일이 6년 전이고, t001_basic.py의 첫 파일 생성일이 5년 전이니 테스트 케이스 추가는 나중에 했음을 확인했다.
