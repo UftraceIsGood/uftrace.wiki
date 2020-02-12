@@ -34,12 +34,15 @@ TUI는 사용자가 키와 같은 UI를 이용하여 터미널 창에서 graph, 
 ### 김도현
 1. commit 링크: https://github.com/namhyung/uftrace/commit/f0418cecad811883d9dd299aa9309f5ca2ec5dcd
 
-1. commit 메시지 해석:
+2. commit 메시지 해석:
 깊게 중첩된 재귀문이 있는 경우, 기존에는 호출이 있을 때마다 호출을 시도하여, 작은 깊이에도 최대 호출(1024)을 초과한다고 Segmentation fault를 제출했습니다. 해당 커밋을 통해 호출이 깊게 중첩되었을 경우에는 기록된 데이터를 flush하여 모든 호출이 정상 실행되도록 합니다.
 
-1. commit 코드 (주요)수정분 캡쳐:
+3. commit 코드 (주요)수정분 캡쳐:
 
-1. commit 코드 수정내용 간략해석(이해가 가능한지점까지):
+![](https://lh3.googleusercontent.com/GRLneNs8HgWG99pMB7LSg8At7qjgQ3oTQrmUif6d7_tlIusUArq62OdYieCr4_FCo5qQ-5rF1YfzM9l6uhK2qyXZ5tBlbZTbrAR-cgKqxmBpHX9BEqETsuCwowPKuz-V1c9zRu4e)
+![](https://lh6.googleusercontent.com/MkhN6fLPy1RYL3axbZ3anV3eQujihgf2iBuzHHJbNMRrJx5_NqIVFQCO7evNPypLEjGbMxeLSv5MqnCgI4nLFu6LqVYsr1chnXV4Wb6ZoUHOx7CfU9-6ivgi2rnUlF2kDmlAMKhW)
+
+4. commit 코드 수정내용 간략해석(이해가 가능한지점까지):
 warned 변수를 mcount_thread_data 구조체 내에 내장시킴
 warned가 true인 경우, 단순히 segment fault를 도출시키는 것이 아니라 rstack을 flush시켜준다. (record_trace_data() 함수 이용)
 
