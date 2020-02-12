@@ -17,7 +17,7 @@ s-abc.c의 첫 파일 생성일이 6년 전이고, t001_basic.py의 첫 파일 �
 
 1. tui: support a way to change sort key in TUI report mode
 Added function to sort by key when pressing 's' key in TUI report mode.
-The 's' key changes thcommit 링크: https://github.com/namhyung/uftrace/commit/f0418cecad811883d9dd299aa9309f5ca2ec5dcde sort order when the current window is in report mode, then set the cursor to the top.
+The 's' key changes to sort order when the current window is in report mode, then set the cursor to the top.
 
 1. commit 코드 (주요)수정분 캡쳐:
 
