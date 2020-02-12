@@ -24,7 +24,7 @@ The 's' key changes to sort order when the current window is in report mode, the
 3. commit 코드 (주요)수정분 캡쳐:
 
 ![](https://lh6.googleusercontent.com/9JeOCOOS9fA1Gsy1OY7A-77vWJ_lFLv5f50afV68qAqKJIOww41ww2JcHLfuR0X1aP75tLYbcUzMvcXKjSrjykuys2QQ61EkbLL3lWvZ)
-https://lh3.googleusercontent.com/F8qJJtUozwRrkLULeEE4MQnUE9jl1LPR_WPbUbbNF-QhtPT1CsmejT_PXU7L38avae-G5ayuRQaCZ7HVKPfCob9KGsuXXJPauGsPRZbS5-a5LGjNEXV-pQ8hBcN6sKJYw7gO-T-8
+![](https://lh3.googleusercontent.com/F8qJJtUozwRrkLULeEE4MQnUE9jl1LPR_WPbUbbNF-QhtPT1CsmejT_PXU7L38avae-G5ayuRQaCZ7HVKPfCob9KGsuXXJPauGsPRZbS5-a5LGjNEXV-pQ8hBcN6sKJYw7gO-T-8)
 
 4. commit 코드 수정내용 간략해석(이해가 가능한지점까지):
 이번 커밋에 추가된 기능은 TUI report 모드에서 정렬 키를 변경하는 방법입니다.
