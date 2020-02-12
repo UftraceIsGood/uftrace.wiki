@@ -122,7 +122,7 @@ $ trace2html cpython.json
 cpython.html
 ```
 
-**7. Visualized trace output of cpython**
+**7. 파이썬의 출력 트레이싱 시각화**
 - chrome: https://uftrace.github.io/dump/cpython.html
 - flame-graph: https://uftrace.github.io/dump/cpython.svg
 
