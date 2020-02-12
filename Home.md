@@ -4,7 +4,7 @@
 * 기술분야 : tracing
 * 프로젝트 Git repository URL : ttps://github.com/namhyung/uftrace
 ### 폴더구조
-
+![](/home/swedu/s.png)
 ### 총 파일 개수와 소스코드 라인 수 (cloc 활용)
 
 
